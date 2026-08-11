@@ -1,4 +1,5 @@
 {
+  "client_id": "https://sunnythakur-sumo.github.io/oauth-client-metadata/.well-known/oauth-client-metadata.json",
   "client_name": "Mobot - Slack Agent",
   "client_uri": "https://darkness-subprime-eagle.ngrok-free.dev",
   "redirect_uris": [
