@@ -1,0 +1,10 @@
+{
+  "client_id": "https://sunnythakur-sumo.github.io/oauth-client-metadata/oauth-client-metadata.json",
+  "client_name": "Mobot - Slack Agent",
+  "client_uri": "https://github.com/sunnythakur-sumo/oauth-client-metadata",
+  "redirect_uris": ["http://localhost:3000/oauth/callback"],
+  "grant_types": ["authorization_code"],
+  "response_types": ["code"],
+  "token_endpoint_auth_method": "none",
+  "scope": "runLogSearch runMetricsQuery viewLibrary manageCollectors"
+}
