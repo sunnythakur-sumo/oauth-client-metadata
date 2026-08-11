@@ -1,0 +1,12 @@
+{
+  "client_name": "Mobot - Slack Agent",
+  "client_uri": "https://darkness-subprime-eagle.ngrok-free.dev",
+  "redirect_uris": [
+    "http://localhost:3000/oauth/callback",
+    "https://darkness-subprime-eagle.ngrok-free.dev/oauth/callback"
+  ],
+  "grant_types": ["authorization_code"],
+  "response_types": ["code"],
+  "token_endpoint_auth_method": "none",
+  "scope": "runLogSearch runMetricsQuery viewLibrary manageCollectors"
+}
