@@ -4,8 +4,11 @@
   "client_uri": "https://github.com/sunnythakur-sumo/oauth-client-metadata",
   "redirect_uris": [
     "http://localhost/callback/mobot-slack-agent",
+    "http://localhost:3000/callback/mobot-slack-agent",
     "http://127.0.0.1/callback/mobot-slack-agent",
-    "http://[::1]/callback/mobot-slack-agent"
+    "http://127.0.0.1:3000/callback/mobot-slack-agent",
+    "http://[::1]/callback/mobot-slack-agent",
+    "http://[::1]:3000/callback/mobot-slack-agent"
   ],
   "grant_types": [
     "authorization_code",
